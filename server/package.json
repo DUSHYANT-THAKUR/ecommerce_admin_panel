@@ -1,0 +1,27 @@
+{
+  "name": "newserver",
+  "version": "1.0.0",
+  "main": "index.js",
+  "homepage": "/admin",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "email-validator": "^2.0.4",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "md5": "^2.3.0",
+    "multer": "^2.0.0",
+    "mysql": "^2.18.1",
+    "nodemon": "^3.1.10",
+    "util": "^0.12.5",
+    "xlsx": "^0.18.5"
+  }
+}

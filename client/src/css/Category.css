@@ -1,0 +1,53 @@
+.ql-toolbar.ql-snow {
+  border-radius: 8px 8px 0 0;
+  border: 1px solid #ccc;
+}
+.ql-container.ql-snow {
+  border-radius: 0 0 8px 8px;
+  border: 1px solid #ccc;
+  min-height: 150px;
+  font-size: 1rem;
+}
+
+
+/* edit category page css */
+/* ProductEditForm.css */
+
+body {
+  background: linear-gradient(to right, #f8f9fa, #e8f0ff);
+}
+
+.card {
+  background: #ffffff;
+  border: none;
+  border-radius: 1rem;
+}
+
+.form-floating > label {
+  color: #6c757d;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* sub category css */
+.modal-backdrop {
+  display: none !important;  /* ❌ Remove this if present */
+  background-color: transparent !important;  /* ❌ This disables the dim effect */
+}
+
+
+/* edit sub category  */
+
+/* Optional Custom CSS */
+.modal-body {
+  font-size: 0.95rem;
+}
+
+.modal-body .row {
+  border-bottom: 1px dashed #ddd;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.5rem;
+}

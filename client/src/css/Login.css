@@ -1,0 +1,116 @@
+.auth-form {
+	width: 80%;
+	padding: 30px;
+	border-radius: 12px;
+	background: #1a1a2e;
+	box-shadow: 0 0 20px rgba(244, 148, 79, 0.5);
+
+}
+
+.auth-mainheading {
+	color: #00f0ff;
+	text-shadow: "0 0 10px #00f0ff";
+}
+
+
+.rotating-fire {
+	position: absolute;
+	width: 80%;
+	/* max-width: 500px; */
+	right: 5px;
+	height: auto;
+	opacity: 0.8;
+	animation: spin 12s linear infinite;
+	transform-origin: center center;
+	z-index: 1;
+  }
+  
+  .rotating-fire-register{
+	position: absolute;
+	width: 80%;
+	max-width: 700px;
+	height: auto;
+	opacity: 0.8;
+	animation: spin 12s linear infinite;
+	transform-origin: center center;
+	z-index: 1;
+  }
+  .ninja-girl {
+	position: relative;
+	z-index: 2;
+  }
+  
+
+/* Fire rotation animation */
+@keyframes spin {
+	from {
+		transform: rotate(0deg);
+	}
+
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+
+/* Floating effect */
+@keyframes floatUpDown {
+
+	0%,
+	100% {
+		transform: translateY(0);
+	}
+
+	50% {
+		transform: translateY(-18px);
+	}
+}
+
+
+@keyframes floatImage {
+	0% {
+		transform: translateY(0px);
+	}
+
+	50% {
+		transform: translateY(-15px);
+	}
+
+	100% {
+		transform: translateY(0px);
+	}
+}
+
+
+  .auth-page-wrapper {
+  height: 100vh;
+  /* overflow: hidden; */
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-outer {
+  flex-grow: 1;
+  overflow: hidden;
+  background-image: url('../assets/img/abstract-bright-light-background_23-2148897536.avif');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.ninja-girl,
+.rotating-fire {
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.btn-gaming-blue {
+	background: linear-gradient(135deg, #00f0ff, #00aaff);
+	border: none;
+	font-weight: bold;
+  /* background-color: ; */
+}
+
+.btn-gaming-blue:hover {
+	background: linear-gradient(135deg, #18e8f7, #57c7ff);
+}

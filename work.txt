@@ -1,0 +1,6 @@
+Attribute changes :-
+
+1) backend->
+  *) products-> setAttribute api changes
+  *) uploadExcel-> uploadExcel api k ander ->configuration products k liye detailsForProduct obj mai -> added line(product_attribute : jsonData[i].attribute_type)
+2) frontend ->product k ander-> SetAttributeModal.jsx k ander-> (formData.append("product_attribute", selectedType);) added this inside formData obj only
